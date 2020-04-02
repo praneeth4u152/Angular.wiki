@@ -23,3 +23,9 @@ intercept(request: HttpRequest<any>, next: HttpHandler): Observable<HttpEvent<an
 
 like adding header like jwtauthorization token to backend from frontend
 
+
+---------------------
+Angular is composed of modules , Each module is decorated with  @NgModule decorator to declare it as a module
+
+Decorators : These are functions that modify the behaviour of javascript class , these decorators attach metadata to class which tell classes how to work .
+
